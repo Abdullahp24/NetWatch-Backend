@@ -1,0 +1,4 @@
+# Backend (netwatch/) uses only the Python standard library.
+# These are for the Streamlit dashboard / example:
+streamlit
+pandas

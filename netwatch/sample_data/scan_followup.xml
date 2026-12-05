@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<!-- Sample data: a follow-up scan one day later.
+     Changes vs baseline: telnet closed on .1, MySQL upgraded and 8080 opened on .10,
+     .25 went offline, new printer .42 appeared. -->
+<nmaprun scanner="nmap" args="nmap -T4 -sV --top-ports 1000 -oX - 192.168.10.0/24" start="1795766400" version="7.94" xmloutputversion="1.05">
+  <host starttime="1795766401" endtime="1795766460">
+    <status state="up" reason="arp-response" reason_ttl="0"/>
+    <address addr="192.168.10.1" addrtype="ipv4"/>
+    <address addr="00:1A:2B:3C:4D:01" addrtype="mac" vendor="Cisco Systems"/>
+    <hostnames><hostname name="gateway.lab.local" type="PTR"/></hostnames>
+    <ports>
+      <extraports state="closed" count="998"/>
+      <port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="255"/><service name="ssh" product="Cisco SSH" version="1.25" extrainfo="protocol 2.0" method="probed" conf="10"/></port>
+      <port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="255"/><service name="http" product="Cisco IOS http config" method="probed" conf="10"/></port>
+    </ports>
+    <os><osmatch name="Cisco IOS 15.X" accuracy="95"/></os>
+  </host>
+  <host starttime="1795766401" endtime="1795766480">
+    <status state="up" reason="arp-response" reason_ttl="0"/>
+    <address addr="192.168.10.10" addrtype="ipv4"/>
+    <address addr="08:00:27:AA:BB:10" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+    <hostnames><hostname name="ubuntu-server.lab.local" type="PTR"/></hostnames>
+    <ports>
+      <extraports state="closed" count="997"/>
+      <port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="8.9p1 Ubuntu 3ubuntu0.6" extrainfo="Ubuntu Linux; protocol 2.0" method="probed" conf="10"/></port>
+      <port protocol="tcp" portid="3306"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="mysql" product="MySQL" version="8.0.40" method="probed" conf="10"/></port>
+      <port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Apache Tomcat" version="10.1.16" method="probed" conf="10"/></port>
+    </ports>
+  </host>
+  <host starttime="1795766401" endtime="1795766470">
+    <status state="up" reason="arp-response" reason_ttl="0"/>
+    <address addr="192.168.10.42" addrtype="ipv4"/>
+    <address addr="3C:2A:F4:12:34:42" addrtype="mac" vendor="Brother Industries"/>
+    <hostnames><hostname name="printer.lab.local" type="PTR"/></hostnames>
+    <ports>
+      <extraports state="closed" count="997"/>
+      <port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Debut embedded httpd" version="1.20" method="probed" conf="10"/></port>
+      <port protocol="tcp" portid="631"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ipp" method="table" conf="3"/></port>
+      <port protocol="tcp" portid="9100"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="jetdirect" method="table" conf="3"/></port>
+    </ports>
+  </host>
+  <runstats>
+    <finished time="1795766520" elapsed="120.00" exit="success"/>
+    <hosts up="3" down="253" total="256"/>
+  </runstats>
+</nmaprun>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<!-- Sample data for development/demo: a baseline service scan of a lab /24. -->
+<nmaprun scanner="nmap" args="nmap -T4 -sV --top-ports 1000 -oX - 192.168.10.0/24" start="1795680000" version="7.94" xmloutputversion="1.05">
+  <host starttime="1795680001" endtime="1795680060">
+    <status state="up" reason="arp-response" reason_ttl="0"/>
+    <address addr="192.168.10.1" addrtype="ipv4"/>
+    <address addr="00:1A:2B:3C:4D:01" addrtype="mac" vendor="Cisco Systems"/>
+    <hostnames><hostname name="gateway.lab.local" type="PTR"/></hostnames>
+    <ports>
+      <extraports state="closed" count="997"/>
+      <port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="255"/><service name="ssh" product="Cisco SSH" version="1.25" extrainfo="protocol 2.0" method="probed" conf="10"/></port>
+      <port protocol="tcp" portid="23"><state state="open" reason="syn-ack" reason_ttl="255"/><service name="telnet" product="Cisco router telnetd" method="probed" conf="10"/></port>
+      <port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="255"/><service name="http" product="Cisco IOS http config" method="probed" conf="10"/></port>
+    </ports>
+    <os><osmatch name="Cisco IOS 15.X" accuracy="95"/></os>
+  </host>
+  <host starttime="1795680001" endtime="1795680080">
+    <status state="up" reason="arp-response" reason_ttl="0"/>
+    <address addr="192.168.10.10" addrtype="ipv4"/>
+    <address addr="08:00:27:AA:BB:10" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+    <hostnames><hostname name="ubuntu-server.lab.local" type="PTR"/></hostnames>
+    <ports>
+      <extraports state="closed" count="998"/>
+      <port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="8.9p1 Ubuntu 3ubuntu0.6" extrainfo="Ubuntu Linux; protocol 2.0" method="probed" conf="10"/></port>
+      <port protocol="tcp" portid="3306"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="mysql" product="MySQL" version="8.0.35" method="probed" conf="10"/></port>
+    </ports>
+  </host>
+  <host starttime="1795680001" endtime="1795680090">
+    <status state="up" reason="arp-response" reason_ttl="0"/>
+    <address addr="192.168.10.25" addrtype="ipv4"/>
+    <address addr="08:00:27:AA:BB:25" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+    <hostnames><hostname name="win10-client.lab.local" type="PTR"/></hostnames>
+    <ports>
+      <extraports state="filtered" count="997"/>
+      <port protocol="tcp" portid="135"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="msrpc" product="Microsoft Windows RPC" method="probed" conf="10"/></port>
+      <port protocol="tcp" portid="139"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="netbios-ssn" product="Microsoft Windows netbios-ssn" method="probed" conf="10"/></port>
+      <port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="microsoft-ds" method="table" conf="3"/></port>
+    </ports>
+    <os><osmatch name="Microsoft Windows 10 1909 - 2004" accuracy="96"/></os>
+  </host>
+  <runstats>
+    <finished time="1795680120" elapsed="120.00" exit="success"/>
+    <hosts up="3" down="253" total="256"/>
+  </runstats>
+</nmaprun>
