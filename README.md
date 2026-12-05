@@ -110,5 +110,3 @@ Scans run only against CIDRs in `approved_ranges` (none by default). The size li
 
 ## 🔗 GitHub Repository
 **Repository URL:** [https://github.com/Abdullahp24/NetWatch-Backend](https://github.com/Abdullahp24/NetWatch-Backend)
-
----
