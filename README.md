@@ -17,6 +17,7 @@ Python backend, SQLite schema, and scan-history storage/retrieval for **NetWatch
 - [Project Layout](#layout)
 - [Testing](#tests)
 - [Safety](#safety)
+- [GitHub Repository](#github-repository)
 
 ---
 
@@ -103,3 +104,11 @@ python -m unittest discover -s tests -v
 ## Safety
 
 Scans run only against CIDRs in `approved_ranges` (none by default). The size limit is 1024 addresses. Users choose a predefined profile rather than raw nmap flags, and hostnames, nmap range syntax, and option-like input are rejected. This is an inventory and exposure-auditing tool, not a penetration-testing tool.
+
+
+---
+
+## 🔗 GitHub Repository
+**Repository URL:** [https://github.com/Abdullahp24/NetWatch-Backend](https://github.com/Abdullahp24/NetWatch-Backend)
+
+---
