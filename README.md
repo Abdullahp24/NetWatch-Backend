@@ -1,29 +1,24 @@
 # NetWatch: Backend & Storage
 
-A Python-based backend, SQLite database, and scan-history storage system for the NetWatch Network Intelligence and Security Auditing Platform.
+Python backend, SQLite schema, and scan-history storage/retrieval for **NetWatch**, the Network Intelligence and Security Auditing Platform. 
 
-**Course:** Computer Networks Lab  
-**Project:** Network Intelligence and Security Auditing Platform  
-**Student:** Muhammad Abdullah Khan (24P-0735)  
-**Team:** Muhammad Abdullah Khan, Danial Hassan, Muhammad Ali, Ayan Shibli, Muhammad Bilal, Wasi Kamal 
+> **Course:** Computer Networks Lab  
+> **Project:** Network Intelligence and Security Auditing Platform  
+> **Student:** Muhammad Abdullah Khan (24P-0735)  
+> **Team:** Muhammad Abdullah Khan, Danial Hassan, Muhammad Ali, Ayan Shibli, Muhammad Bilal, Wasi Kamal  
 
 ---
 
 ## Table of Contents
-* [Features](#what-this-module-provides)
-* [Tech Stack](#tech-stack)
-* [Project Structure](#layout)
-* [Quick Start](#quick-start)
-* [Running the Dashboard](#using-it-from-python--streamlit)
-* [Testing](#tests)
-* [Safety & Limitations](#safety)
+- [Features](#what-this-module-provides)
+- [Tech Stack](#tech-stack)
+- [Quick Start](#quick-start)
+- [Using it from Python / Streamlit](#using-it-from-python--streamlit)
+- [Project Layout](#layout)
+- [Testing](#tests)
+- [Safety](#safety)
 
 ---
-# NetWatch: Backend & Storage
-
-Python backend, SQLite schema, and scan-history storage/retrieval for **NetWatch**, the Network Intelligence and Security Auditing Platform (Computer Networks Lab).
-
-**Module owner:** Muhammad Abdullah Khan (24P-0735)
 
 ## What this module provides
 
@@ -34,7 +29,13 @@ Python backend, SQLite schema, and scan-history storage/retrieval for **NetWatch
 - **CLI** (`python -m netwatch ...`) for testing and the live demo.
 - **Sample data** so the dashboard can be built without nmap or network access.
 
-It needs only Python 3.10+ and nmap (for real scans). There are no pip dependencies.
+## Tech Stack
+
+- **Python 3.10+** (Standard library only - no pip dependencies for the backend)
+- **SQLite** (Database)
+- **Nmap** (Network scanning)
+- **Streamlit & Pandas** (Dashboard integration)
+
 
 ## Quick start
 
